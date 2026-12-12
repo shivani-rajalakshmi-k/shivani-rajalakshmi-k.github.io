@@ -17,7 +17,7 @@ window.SITE = {
   headline:
     "I build reliable web and mobile software, test it until it behaves, and explain it clearly to the people who use it.",
   location: "Trichy, Tamil Nadu, India",
-  photo: "assets/shivani.jpg",
+  photo: "shivani.jpg",
   // Small floating tags around your photo. Colors: "sun", "coral", "blue", "mint".
   floatChips: [
     { text: "Published patent", color: "sun" },
