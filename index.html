@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivani Rajalakshmi K | Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a computer science student, with a bright flat-vector city skyline theme. Visitors scroll through About, Projects, Experience, Skills, Communication, Achievements and Contact sections, filter projects, switch between day and night, or use a plain quick view. Similar to a modern developer portfolio.">
+<meta name="description" content="Portfolio of Shivani Rajalakshmi K, Computer Science undergraduate and full-stack developer. Projects, experience, skills and contact details.">
+<meta property="og:title" content="Shivani Rajalakshmi K | Portfolio">
+<meta property="og:description" content="Computer Science undergraduate, full-stack developer and published patent author. See projects, experience and skills.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#86D6FF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F6BFF'/%3E%3Crect x='14' y='22' width='14' height='28' rx='2' fill='%23fff'/%3E%3Crect x='32' y='12' width='18' height='38' rx='2' fill='%23FFC83D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#welcome" aria-label="Back to the top"><span class="brand-mark" aria-hidden="true"></span><span id="brandName">Portfolio</span></a>
+  <nav class="links" id="links" aria-label="Sections"></nav>
+  <div class="tools">
+    <button class="pill" id="quickBtn" type="button" aria-pressed="false" title="Switch to a plain, fast-to-scan layout">Quick view</button>
+    <button class="pill icon" id="themeBtn" type="button" aria-pressed="false" aria-label="Switch between day and night" title="Day / night">
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+    </button>
+    <button class="pill icon menu" id="menuBtn" type="button" aria-expanded="false" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<aside class="metro" id="metro" aria-label="Section map"></aside>
+<button class="totop" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+<noscript><p style="margin:90px 20px;font:18px sans-serif">This portfolio needs JavaScript to display. You can reach Shivani Rajalakshmi K at shivanirajalakshmik@gmail.com.</p></noscript>
+
+<main id="main">
+
+  <!-- HOME -->
+  <section class="hero" id="welcome" data-label="Home">
+    <div class="sky sky-day deco" aria-hidden="true"></div>
+    <div class="sky sky-night deco" aria-hidden="true"></div>
+    <div class="stars deco" id="stars" aria-hidden="true"></div>
+    <div class="orb sun deco" aria-hidden="true"></div>
+    <div class="orb moon deco" aria-hidden="true"></div>
+    <div class="clouds deco" aria-hidden="true">
+      <svg class="cloud c1" viewBox="0 0 120 50"><path d="M20 44a14 14 0 0 1 2-28 20 20 0 0 1 38-4 16 16 0 0 1 28 8 12 12 0 0 1 10 24z"/></svg>
+      <svg class="cloud c2" viewBox="0 0 120 50"><path d="M20 44a14 14 0 0 1 2-28 20 20 0 0 1 38-4 16 16 0 0 1 28 8 12 12 0 0 1 10 24z"/></svg>
+      <svg class="cloud c3" viewBox="0 0 120 50"><path d="M20 44a14 14 0 0 1 2-28 20 20 0 0 1 38-4 16 16 0 0 1 28 8 12 12 0 0 1 10 24z"/></svg>
+    </div>
+    <div class="skyline deco" aria-hidden="true">
+      <div class="layer far" data-rate="0.10"></div>
+      <div class="layer mid" data-rate="0.22"></div>
+      <div class="layer near" data-rate="0.36"></div>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="chip" id="heroLoc"></p>
+        <h1 id="heroName"></h1>
+        <p class="role"><span id="heroBase"></span> · <span class="typed" id="typed" aria-live="off"></span></p>
+        <p class="lede" id="heroLede"></p>
+        <div class="cta" id="heroCta"></div>
+      </div>
+      <figure class="portrait" id="portrait">
+        <div class="photo"><img id="heroPhoto" alt="Portrait of Shivani Rajalakshmi K" width="720" height="1280" fetchpriority="high"></div>
+      </figure>
+    </div>
+    <div class="wrap"><ul class="stats stg" id="heroStats"></ul></div>
+  </section>
+
+
+  <div class="road deco" aria-hidden="true"></div>
+
+  <!-- ABOUT -->
+  <section class="district" id="campus" data-label="About me">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 02</span><h2>About Me</h2><p class="sub">A little about me and my education.</p></div>
+      <div class="two">
+        <div class="card reveal" id="aboutCard"></div>
+        <div class="stack reveal" id="eduStack"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="road deco r2" aria-hidden="true"></div>
+
+  <!-- PROJECTS -->
+  <section class="district alt" id="tower" data-label="Projects">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 03</span><h2>Projects</h2><p class="sub">Things I've built. Select a project to see the details.</p></div>
+      <div class="filters reveal" id="filters" role="group" aria-label="Filter projects by type"></div>
+      <div class="tower-grid reveal">
+        <div class="tower" id="towerFloors" role="tablist" aria-label="Projects"></div>
+        <article class="detail card" id="projectDetail" aria-live="polite"></article>
+      </div>
+      <div class="penthouse reveal" id="patent"></div>
+    </div>
+  </section>
+
+
+  <div class="road deco" aria-hidden="true"></div>
+
+  <!-- EXPERIENCE -->
+  <section class="district" id="business" data-label="Experience">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 04</span><h2>Experience</h2><p class="sub">Internships and team roles where I've worked on real projects.</p></div>
+      <ol class="timeline reveal" id="expList"></ol>
+    </div>
+  </section>
+
+
+  <div class="road deco r2" aria-hidden="true"></div>
+
+  <!-- SKILLS -->
+  <section class="district alt" id="skills" data-label="Skills">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 05</span><h2>Skills</h2><p class="sub">Technologies and tools I work with.</p></div>
+      <div class="blocks reveal" id="skillBlocks"></div>
+    </div>
+  </section>
+
+
+  <div class="road deco" aria-hidden="true"></div>
+
+  <!-- COMMUNICATION -->
+  <section class="district" id="broadcast" data-label="Communication">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 06</span><h2>Communication</h2><p class="sub">How I communicate, and the languages I speak.</p></div>
+      <div class="two bc reveal">
+        <div class="mast" aria-hidden="true">
+          <svg viewBox="0 0 160 260" width="100%" height="100%">
+            <g class="waves"><circle cx="80" cy="46" r="22"/><circle cx="80" cy="46" r="22"/><circle cx="80" cy="46" r="22"/></g>
+            <path d="M80 40 L40 250 M80 40 L120 250 M80 40 V250 M58 140 H102 M50 190 H110 M66 90 H94" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="80" cy="40" r="9" fill="var(--coral)"/>
+          </svg>
+        </div>
+        <div class="card" id="commCard"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="road deco r2" aria-hidden="true"></div>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="district alt" id="hall" data-label="Achievements">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 07</span><h2>Achievements and Certifications</h2><p class="sub">Awards, certifications and recognition.</p></div>
+      <div class="two reveal">
+        <div class="card"><h3>Achievements</h3><ul class="ticks" id="achList"></ul></div>
+        <div class="card"><h3>Certifications</h3><ul class="ticks" id="certList"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="district station" id="contact" data-label="Contact">
+    <div class="wrap">
+      <div class="head reveal"><span class="sign">Section 08</span><h2>Contact</h2><p class="sub">I'd love to hear from you. Reach out in any way below.</p></div>
+      <div class="avail reveal" id="avail" hidden><i></i><span></span></div>
+      <div class="board reveal" id="board" role="list"></div>
+    </div>
+    <div class="rail deco" aria-hidden="true"><div class="train"></div></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span id="footName"></span><span>Made with care in Trichy</span></div>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
